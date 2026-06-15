@@ -1,0 +1,1 @@
+const{contextBridge,ipcRenderer}=require("electron");ipcRenderer.sendToHost("preload-start"),contextBridge.exposeInMainWorld("wemod",{host:"app"});
